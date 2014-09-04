@@ -5,11 +5,9 @@
     <version>0.1.5-SNAPSHOT</version>
     <name>org.openmarkov.inference.heuristic.minimalCliqueSize</name>
     <description>Minimal Clique Size inference heuristic</description>
-
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
-
     <build>
         <plugins>
             <plugin>
@@ -69,7 +67,6 @@
             <version>4.10</version>
         </dependency>
     </dependencies>
-
     <repositories>
         <repository>
             <id>release</id>
